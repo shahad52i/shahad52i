@@ -5,9 +5,9 @@
 
 ✦ Programming & Web Development ✦
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&color=8CA9E8&center=true&vCenter=true&width=450&lines=Hello+World!;Front-End+Developer;Welcome+to+my+universe)
-
 ⋆｡°✩ ───────────── ✩°｡⋆
+
+*Code with purpose. Learn with curiosity. Build with impact.*
 
 </div>
 
@@ -15,32 +15,72 @@
 
 I'm Shahad, a Programming & Web Development graduate from Saudi Arabia.
 
-- Front-End & Web Development
-- Flutter & Firebase
-- Exploring new technologies
-- Open to new opportunities
+Passionate about technology, software development, and turning ideas into meaningful digital solutions.
+
+- Web & Application Development
+- Programming & Database Technologies
+- Exploring Artificial Intelligence
+- Continuous Learning & Innovation
+- Open to New Opportunities
 
 ### ✧ Languages & Tools
 
-![Skills](https://skillicons.dev/icons?i=html,css,js,php,java,dart,flutter,firebase,git,github,vscode&theme=dark&perline=6)
+<div align="center">
 
-### ☾ My Projects
+![Skills](https://skillicons.dev/icons?i=html,css,js,php,java,dart,flutter,firebase,git,github,vscode,androidstudio&theme=dark&perline=6)
 
-🌙 **FraudEye**
+</div>
 
-Fraud detection application using Flutter.
+### ☾ Featured Projects
 
-✦ **Co-op Training Platform**
+<details open>
+<summary><b>✦ Co-op Training Platform</b></summary>
 
-A web platform for managing cooperative training.
+<br>
 
-✦ **QueueQuest**
+A web-based platform designed to streamline cooperative training management.
 
-AI-powered visitor experience — AgentX Hackathon.
+**Features:**
+- Student dashboard
+- College administration dashboard
+- Training organization dashboard
+- Training opportunities management
+
+**Technologies:** HTML, CSS, JavaScript, Firebase
+
+[🌐 Live Demo](https://shahad52i.github.io/coop-training-demo/index.html) · [💻 Source Code](https://github.com/shahad52i/coop-training-demo)
+
+</details>
+
+<details open>
+<summary><b>✦ QueueQuest — AgentX Hackathon</b></summary>
+
+<br>
+
+An AI-powered platform designed to enhance visitor experiences and transform waiting time into interactive challenges.
+
+[🌐 Live Demo](https://queuequest.lovable.app/)
+
+</details>
+
+<details open>
+<summary><b>✦ FraudEye — Graduation Project</b></summary>
+
+<br>
+
+A mobile application focused on fraud detection and URL trust verification.
+
+**Technologies:** Flutter, Dart
+
+</details>
 
 ### ✧ GitHub Activity
 
+<div align="center">
+
 ![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=shahad52i&theme=tokyo-night&hide_border=true)
+
+</div>
 
 <div align="center">
 
