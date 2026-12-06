@@ -3,97 +3,105 @@
 
 <img src="./banner.png" width="100%" alt="Shahad Alyamany"/>
 
-[About Me](#about-me) · [Tech Stack](#tech-stack) · [Projects](#featured-projects)
+[𝑨𝒃𝒐𝒖𝒕 𝑴𝒆](#about-me) · [𝑻𝒆𝒄𝒉 𝑺𝒕𝒂𝒄𝒌](#tech-stack) · [𝑷𝒓𝒐𝒋𝒆𝒄𝒕𝒔](#featured-projects)
 
-✧ ────────── ☾ ────────── ✧
-
-</div>
-
-## About Me
-
-I'm Shahad, a Programming & Web Development graduate from Saudi Arabia.
-
-Passionate about software development, technology, and turning ideas into meaningful digital solutions.
-
-- Web & Application Development
-- Programming & Database Technologies
-- Exploring Artificial Intelligence
-- Continuous Learning & Innovation
-- Open to New Opportunities
-
-## Tech Stack
-
-**Languages**
-
-`HTML` `CSS` `JavaScript` `PHP` `Java` `Dart`
-
-**Frameworks & Databases**
-
-`Flutter` `Firebase` `Firestore`
-
-**Development Tools**
-
-`Git` `GitHub` `VS Code` `Android Studio`
-
-<div align="center">
-
-✧ ────────── ☾ ────────── ✧
+⋆｡°✩ ────────── ☾ ────────── ✩°｡⋆
 
 </div>
 
-## Featured Projects
+<a name="about-me"></a>
 
-<details open>
-<summary><b>✦ Co-op Training Platform</b></summary>
+## ☾ 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆
 
-<br>
+𝑰'𝒎 𝑺𝒉𝒂𝒉𝒂𝒅, 𝒂 𝑷𝒓𝒐𝒈𝒓𝒂𝒎𝒎𝒊𝒏𝒈 & 𝑾𝒆𝒃 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏𝒕 𝒈𝒓𝒂𝒅𝒖𝒂𝒕𝒆 𝒇𝒓𝒐𝒎 𝑺𝒂𝒖𝒅𝒊 𝑨𝒓𝒂𝒃𝒊𝒂.
 
-**Cooperative Training Project**
+𝑷𝒂𝒔𝒔𝒊𝒐𝒏𝒂𝒕𝒆 𝒂𝒃𝒐𝒖𝒕 𝒕𝒆𝒄𝒉𝒏𝒐𝒍𝒐𝒈𝒚, 𝒔𝒐𝒇𝒕𝒘𝒂𝒓𝒆 𝒅𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏𝒕, 𝒂𝒏𝒅 𝒕𝒖𝒓𝒏𝒊𝒏𝒈 𝒊𝒅𝒆𝒂𝒔 𝒊𝒏𝒕𝒐 𝒎𝒆𝒂𝒏𝒊𝒏𝒈𝒇𝒖𝒍 𝒅𝒊𝒈𝒊𝒕𝒂𝒍 𝒔𝒐𝒍𝒖𝒕𝒊𝒐𝒏𝒔.
 
-A web-based platform for managing cooperative training opportunities, students, and training organizations.
+- ✧ 𝑾𝒆𝒃 & 𝑨𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏𝒕
+- ✧ 𝑷𝒓𝒐𝒈𝒓𝒂𝒎𝒎𝒊𝒏𝒈 & 𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆 𝑻𝒆𝒄𝒉𝒏𝒐𝒍𝒐𝒈𝒊𝒆𝒔
+- ✧ 𝑬𝒙𝒑𝒍𝒐𝒓𝒊𝒏𝒈 𝑨𝒓𝒕𝒊𝒇𝒊𝒄𝒊𝒂𝒍 𝑰𝒏𝒕𝒆𝒍𝒍𝒊𝒈𝒆𝒏𝒄𝒆
+- ✧ 𝑪𝒐𝒏𝒕𝒊𝒏𝒖𝒐𝒖𝒔 𝑳𝒆𝒂𝒓𝒏𝒊𝒏𝒈 & 𝑰𝒏𝒏𝒐𝒗𝒂𝒕𝒊𝒐𝒏
+- ✧ 𝑶𝒑𝒆𝒏 𝒕𝒐 𝑵𝒆𝒘 𝑶𝒑𝒑𝒐𝒓𝒕𝒖𝒏𝒊𝒕𝒊𝒆𝒔
 
-`HTML` `CSS` `JavaScript` `Firebase`
+<a name="tech-stack"></a>
 
-[↗ Live Demo](https://shahad52i.github.io/coop-training-demo/index.html) · [↗ Source Code](https://github.com/shahad52i/coop-training-demo)
+## ✧ 𝑻𝒆𝒄𝒉 𝑺𝒕𝒂𝒄𝒌
 
-</details>
+### 𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔
 
-<details open>
-<summary><b>✦ QueueQuest</b></summary>
+𝑯𝑻𝑴𝑳 · 𝑪𝑺𝑺 · 𝑱𝒂𝒗𝒂𝑺𝒄𝒓𝒊𝒑𝒕 · 𝑷𝑯𝑷 · 𝑱𝒂𝒗𝒂 · 𝑫𝒂𝒓𝒕
 
-<br>
+### 𝑭𝒓𝒂𝒎𝒆𝒘𝒐𝒓𝒌𝒔 & 𝑫𝒂𝒕𝒂𝒃𝒂𝒔𝒆𝒔
 
-**AgentX Hackathon**
+𝑭𝒍𝒖𝒕𝒕𝒆𝒓 · 𝑭𝒊𝒓𝒆𝒃𝒂𝒔𝒆 · 𝑭𝒊𝒓𝒆𝒔𝒕𝒐𝒓𝒆
 
-An AI-powered platform that transforms waiting time into interactive visitor experiences.
+### 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏𝒕 𝑻𝒐𝒐𝒍𝒔
 
-`AI` `React` `TypeScript` `Supabase`
-
-[↗ Live Demo](https://queuequest.lovable.app/)
-
-</details>
-
-<details open>
-<summary><b>✦ FraudEye</b></summary>
-
-<br>
-
-**Graduation Project**
-
-A mobile application focused on fraud detection and URL trust verification.
-
-`Flutter` `Dart`
-
-</details>
-
-## GitHub Activity
-
-[↗ Explore my repositories](https://github.com/shahad52i?tab=repositories)
+𝑮𝒊𝒕 · 𝑮𝒊𝒕𝑯𝒖𝒃 · 𝑽𝑺 𝑪𝒐𝒅𝒆 · 𝑨𝒏𝒅𝒓𝒐𝒊𝒅 𝑺𝒕𝒖𝒅𝒊𝒐
 
 <div align="center">
 
-✧ ────────── ☾ ────────── ✧
+⋆｡°✩ ────────── ☾ ────────── ✩°｡⋆
 
-*Somewhere between code and the stars.*
+</div>
+
+<a name="featured-projects"></a>
+
+## ☾ 𝑭𝒆𝒂𝒕𝒖𝒓𝒆𝒅 𝑷𝒓𝒐𝒋𝒆𝒄𝒕𝒔
+
+<details open>
+<summary>✦ 𝑪𝒐-𝒐𝒑 𝑻𝒓𝒂𝒊𝒏𝒊𝒏𝒈 𝑷𝒍𝒂𝒕𝒇𝒐𝒓𝒎</summary>
+
+<br>
+
+𝑪𝒐𝒐𝒑𝒆𝒓𝒂𝒕𝒊𝒗𝒆 𝑻𝒓𝒂𝒊𝒏𝒊𝒏𝒈 𝑷𝒓𝒐𝒋𝒆𝒄𝒕
+
+𝑨 𝒘𝒆𝒃-𝒃𝒂𝒔𝒆𝒅 𝒑𝒍𝒂𝒕𝒇𝒐𝒓𝒎 𝒇𝒐𝒓 𝒎𝒂𝒏𝒂𝒈𝒊𝒏𝒈 𝒄𝒐𝒐𝒑𝒆𝒓𝒂𝒕𝒊𝒗𝒆 𝒕𝒓𝒂𝒊𝒏𝒊𝒏𝒈 𝒐𝒑𝒑𝒐𝒓𝒕𝒖𝒏𝒊𝒕𝒊𝒆𝒔, 𝒔𝒕𝒖𝒅𝒆𝒏𝒕𝒔, 𝒂𝒏𝒅 𝒕𝒓𝒂𝒊𝒏𝒊𝒏𝒈 𝒐𝒓𝒈𝒂𝒏𝒊𝒛𝒂𝒕𝒊𝒐𝒏𝒔.
+
+𝑯𝑻𝑴𝑳 · 𝑪𝑺𝑺 · 𝑱𝒂𝒗𝒂𝑺𝒄𝒓𝒊𝒑𝒕 · 𝑭𝒊𝒓𝒆𝒃𝒂𝒔𝒆
+
+[✧ 𝑳𝒊𝒗𝒆 𝑫𝒆𝒎𝒐](https://shahad52i.github.io/coop-training-demo/index.html) · [✧ 𝑺𝒐𝒖𝒓𝒄𝒆 𝑪𝒐𝒅𝒆](https://github.com/shahad52i/coop-training-demo)
+
+</details>
+
+<details open>
+<summary>✦ 𝑸𝒖𝒆𝒖𝒆𝑸𝒖𝒆𝒔𝒕</summary>
+
+<br>
+
+𝑨𝒈𝒆𝒏𝒕𝑿 𝑯𝒂𝒄𝒌𝒂𝒕𝒉𝒐𝒏
+
+𝑨𝒏 𝑨𝑰-𝒑𝒐𝒘𝒆𝒓𝒆𝒅 𝒑𝒍𝒂𝒕𝒇𝒐𝒓𝒎 𝒕𝒉𝒂𝒕 𝒕𝒓𝒂𝒏𝒔𝒇𝒐𝒓𝒎𝒔 𝒘𝒂𝒊𝒕𝒊𝒏𝒈 𝒕𝒊𝒎𝒆 𝒊𝒏𝒕𝒐 𝒊𝒏𝒕𝒆𝒓𝒂𝒄𝒕𝒊𝒗𝒆 𝒗𝒊𝒔𝒊𝒕𝒐𝒓 𝒆𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆𝒔.
+
+𝑨𝑰 · 𝑹𝒆𝒂𝒄𝒕 · 𝑻𝒚𝒑𝒆𝑺𝒄𝒓𝒊𝒑𝒕 · 𝑺𝒖𝒑𝒂𝒃𝒂𝒔𝒆
+
+[✧ 𝑳𝒊𝒗𝒆 𝑫𝒆𝒎𝒐](https://queuequest.lovable.app/)
+
+</details>
+
+<details open>
+<summary>✦ 𝑭𝒓𝒂𝒖𝒅𝑬𝒚𝒆</summary>
+
+<br>
+
+𝑮𝒓𝒂𝒅𝒖𝒂𝒕𝒊𝒐𝒏 𝑷𝒓𝒐𝒋𝒆𝒄𝒕
+
+𝑨 𝒎𝒐𝒃𝒊𝒍𝒆 𝒂𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏 𝒇𝒐𝒄𝒖𝒔𝒆𝒅 𝒐𝒏 𝒇𝒓𝒂𝒖𝒅 𝒅𝒆𝒕𝒆𝒄𝒕𝒊𝒐𝒏 𝒂𝒏𝒅 𝑼𝑹𝑳 𝒕𝒓𝒖𝒔𝒕 𝒗𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏.
+
+𝑭𝒍𝒖𝒕𝒕𝒆𝒓 · 𝑫𝒂𝒓𝒕
+
+</details>
+
+## ✧ 𝑮𝒊𝒕𝑯𝒖𝒃 𝑨𝒄𝒕𝒊𝒗𝒊𝒕𝒚
+
+[✧ 𝑬𝒙𝒑𝒍𝒐𝒓𝒆 𝒎𝒚 𝒓𝒆𝒑𝒐𝒔𝒊𝒕𝒐𝒓𝒊𝒆𝒔](https://github.com/shahad52i?tab=repositories)
+
+<div align="center">
+
+⋆｡°✩ ────────── ☾ ────────── ✩°｡⋆
+
+𝑺𝒐𝒎𝒆𝒘𝒉𝒆𝒓𝒆 𝒃𝒆𝒕𝒘𝒆𝒆𝒏 𝒄𝒐𝒅𝒆 𝒂𝒏𝒅 𝒕𝒉𝒆 𝒔𝒕𝒂𝒓𝒔.
+
+☾
 
 </div>
