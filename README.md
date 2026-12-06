@@ -1,21 +1,19 @@
 
 <div align="center">
 
-# ☾ Shahad Alyamany
+<img src="./banner.png" width="100%" alt="Shahad Alyamany"/>
 
-✦ Programming & Web Development ✦
+[About Me](#about-me) · [Tech Stack](#tech-stack) · [Projects](#featured-projects)
 
-⋆｡°✩ ───────────── ✩°｡⋆
-
-*Code with purpose. Learn with curiosity. Build with impact.*
+✧ ────────── ☾ ────────── ✧
 
 </div>
 
-### ☾ About Me
+## About Me
 
 I'm Shahad, a Programming & Web Development graduate from Saudi Arabia.
 
-Passionate about technology, software development, and turning ideas into meaningful digital solutions.
+Passionate about software development, technology, and turning ideas into meaningful digital solutions.
 
 - Web & Application Development
 - Programming & Database Technologies
@@ -23,71 +21,79 @@ Passionate about technology, software development, and turning ideas into meanin
 - Continuous Learning & Innovation
 - Open to New Opportunities
 
-### ✧ Languages & Tools
+## Tech Stack
+
+**Languages**
+
+`HTML` `CSS` `JavaScript` `PHP` `Java` `Dart`
+
+**Frameworks & Databases**
+
+`Flutter` `Firebase` `Firestore`
+
+**Development Tools**
+
+`Git` `GitHub` `VS Code` `Android Studio`
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=html,css,js,php,java,dart,flutter,firebase,git,github,vscode,androidstudio&theme=dark&perline=6)
+✧ ────────── ☾ ────────── ✧
 
 </div>
 
-### ☾ Featured Projects
+## Featured Projects
 
 <details open>
 <summary><b>✦ Co-op Training Platform</b></summary>
 
 <br>
 
-A web-based platform designed to streamline cooperative training management.
+**Cooperative Training Project**
 
-**Features:**
-- Student dashboard
-- College administration dashboard
-- Training organization dashboard
-- Training opportunities management
+A web-based platform for managing cooperative training opportunities, students, and training organizations.
 
-**Technologies:** HTML, CSS, JavaScript, Firebase
+`HTML` `CSS` `JavaScript` `Firebase`
 
-[🌐 Live Demo](https://shahad52i.github.io/coop-training-demo/index.html) · [💻 Source Code](https://github.com/shahad52i/coop-training-demo)
+[↗ Live Demo](https://shahad52i.github.io/coop-training-demo/index.html) · [↗ Source Code](https://github.com/shahad52i/coop-training-demo)
 
 </details>
 
 <details open>
-<summary><b>✦ QueueQuest — AgentX Hackathon</b></summary>
+<summary><b>✦ QueueQuest</b></summary>
 
 <br>
 
-An AI-powered platform designed to enhance visitor experiences and transform waiting time into interactive challenges.
+**AgentX Hackathon**
 
-[🌐 Live Demo](https://queuequest.lovable.app/)
+An AI-powered platform that transforms waiting time into interactive visitor experiences.
+
+`AI` `React` `TypeScript` `Supabase`
+
+[↗ Live Demo](https://queuequest.lovable.app/)
 
 </details>
 
 <details open>
-<summary><b>✦ FraudEye — Graduation Project</b></summary>
+<summary><b>✦ FraudEye</b></summary>
 
 <br>
+
+**Graduation Project**
 
 A mobile application focused on fraud detection and URL trust verification.
 
-**Technologies:** Flutter, Dart
+`Flutter` `Dart`
 
 </details>
 
-### ✧ GitHub Activity
+## GitHub Activity
+
+[↗ Explore my repositories](https://github.com/shahad52i?tab=repositories)
 
 <div align="center">
 
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=shahad52i&theme=tokyo-night&hide_border=true)
-
-</div>
-
-<div align="center">
-
-⋆｡°✩ ───────────── ✩°｡⋆
+✧ ────────── ☾ ────────── ✧
 
 *Somewhere between code and the stars.*
-
-☾
 
 </div>
